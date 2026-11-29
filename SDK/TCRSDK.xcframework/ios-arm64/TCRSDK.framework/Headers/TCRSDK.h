@@ -17,6 +17,7 @@ FOUNDATION_EXPORT const unsigned char TCRSDKVersionString[];
 
 #import <TCRSDK/TCRSdkConst.h>
 #import <TCRSDK/TcrSession.h>
+#import <TCRSDK/TcrServerSessionInfo.h>
 #import <TCRSDK/TcrRenderView.h>
 #import <TCRSDK/CustomDataChannel.h>
 #import <TCRSDK/PcTouchView.h>

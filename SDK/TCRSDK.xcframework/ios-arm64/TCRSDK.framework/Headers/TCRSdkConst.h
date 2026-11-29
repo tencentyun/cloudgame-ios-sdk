@@ -587,6 +587,19 @@ typedef NS_ENUM(NSUInteger, TcrEvent) {
      *   UNSUPPORTED/FAIL/BUSY: Notification of distribution error and exit streaming session
      */
     DISTRIBUTE_STATUS_CHANGED,
+    /**
+     * This event indicates that the server session info of the current session is ready. <br>
+     *
+     * It is reported once a server session has been accepted while establishing the session
+     * (see TcrSession.start: and accessWithInstanceId: / accessWithInstanceIds:), always before
+     * STATE_CONNECTED, so the app can correlate the session with its own records as soon as the
+     * connection succeeds. In the access scenario, a successful reconnection applies a new server
+     * session and reports this event again with the updated info. If the session fails to be
+     * established, this event is not reported.<br>
+     *
+     * The associated event data is of type TcrServerSessionInfo.
+     */
+    SERVER_SESSION_INFO,
 };
 
 
