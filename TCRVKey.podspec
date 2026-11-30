@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = 'TCRVKey'
-  spec.version      = '3.17.0'
+  spec.version      = '3.18.1'
   spec.license      = { :type => 'MIT' }
   spec.homepage     = 'https://github.com/tencentyun/cloudgame-ios-sdk'
   spec.summary      = 'Tencent Cloud Gaming Virtual Key for iOS (static XCFramework, optional).'

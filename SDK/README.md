@@ -1,6 +1,6 @@
 # SDK（iOS 预编译产物 · 静态产品线）
 
-> 本目录为**静态产品线**（tag `3.17.x-static`）的预编译产物，CocoaPods 通过仓库根的 `*.podspec` 引用本目录。TCRSDK/TCRVkey 为静态 XCFramework（不 Embed），TWEBRTC 当前仍为动态 Framework（需 Embed & Sign）。接入方式见 [Doc/静态库接入指南.md](../Doc/静态库接入指南.md)。  
+> 本目录为**静态产品线**（tag `3.18.x-static`）的预编译产物，CocoaPods 通过仓库根的 `*.podspec` 引用本目录。TCRSDK/TCRVkey 为静态 XCFramework（不 Embed），TWEBRTC 当前仍为动态 Framework（需 Embed & Sign）。接入方式见 [Doc/静态库接入指南.md](../Doc/静态库接入指南.md)。  
 > 上级导航：[仓库根 README](../README.md)
 
 ## 产物清单
